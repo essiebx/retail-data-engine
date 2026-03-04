@@ -1,0 +1,14 @@
+.env
+venv
+target/
+logs/
+dbt_packages/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.vscode/
+.idea/
+*.swp
+*.swo
